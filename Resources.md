@@ -1,0 +1,7 @@
+Useful resources like tutorials or blog posts.
+
+* http://www.guardian.co.uk/info/developer-blog/2012/nov/20/how-we-built-america-elect-graphic-novel-interactive
+* http://webdesign.tutsplus.com/tutorials/htmlcss-tutorials/jazz-up-a-static-webpage-with-subtle-parallax/
+* http://pepsized.com/merry-scrolling-with-skrollr-js/
+* https://rubygems.org/gems/skrollr-rails
+* https://gist.github.com/Prinzhorn/5796546
