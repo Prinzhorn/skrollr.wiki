@@ -1,1 +1,1 @@
-Here's place for some useful tips when using skrollr.
+Here's the place for some useful tips when using skrollr.
