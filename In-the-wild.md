@@ -30,4 +30,3 @@ All these website use skrollr.
 * http://happy.is
 * http://www.futuremylove.com/
 * http://jonnyacevedo.com/
-* http://www.dodge.com/en/2014/durango/
