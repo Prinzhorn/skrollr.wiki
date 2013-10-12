@@ -30,3 +30,4 @@ All these website use skrollr.
 * http://happy.is
 * http://www.futuremylove.com/
 * http://jonnyacevedo.com/
+* http://www.chezlepicier.com/
