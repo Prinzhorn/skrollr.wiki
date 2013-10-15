@@ -2,9 +2,9 @@ Here's the place for some useful tips when using skrollr.
 
 ## Debugging mobile
 
-Debugging a (skrollr) website on mobile is a pain. Especially when you're new to skrollr and don't know what the `#skrollr-body` is about. Here's a handy tip: unless you're debugging device/os specific bugs, you can easily debug mobile with Chrome on desktop. Just switch your user-agent to mobile (e.g. iOS) and enable `Emulate touch events` and skrollr will switch to mobile mode. Refresh the page after changing the settings in order for them to take effect. Here's a screenshot of the Chrome developer tools:
+Debugging a (skrollr) website on mobile is a pain. Especially when you're new to skrollr and don't know what the `#skrollr-body` is about. Here's a handy tip: unless you're debugging device/os specific bugs, you can easily debug mobile with Chrome on desktop. Just switch your user-agent to mobile (e.g. iOS) and enable `Emulate touch events` and skrollr will switch to mobile mode. Refresh the page after changing the settings in order for them to take effect. Here's a screenshot of the Chrome developer tools (open this settings overlay with the little gear in the bottom right corner):
 
-
+![screenshot from 2013-10-15 19 11 21](https://f.cloud.github.com/assets/679144/1335779/0e1e3520-35be-11e3-8b02-18d615d24ab7.png)
 
 ## Output the current scroll position
 
