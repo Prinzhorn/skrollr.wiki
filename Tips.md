@@ -8,4 +8,26 @@ Debugging a (skrollr) website on mobile is a pain. Especially when you're new to
 
 ## Output the current scroll position
 
-_Add infos here..._
+Put a little scroll position indicator top right.
+
+```css
+.scrollpos{
+	position: fixed;
+	z-index: 100;
+	background: #ffffff;
+	top: 0;
+	right: 0;
+}
+```
+
+```html
+<div class="scrollpos"></div>
+```
+
+```js
+skrollr.init({
+    render: function(data) {
+        document.querySelector('.scrollpos').innerHTML = data.curTop;
+    }
+});
+```
