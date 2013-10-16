@@ -31,3 +31,4 @@ All these website use skrollr.
 * http://www.futuremylove.com/
 * http://jonnyacevedo.com/
 * http://www.chezlepicier.com/
+* http://www.mashauri.com
