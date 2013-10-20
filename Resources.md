@@ -5,3 +5,4 @@ Useful resources like tutorials or blog posts.
 * http://pepsized.com/merry-scrolling-with-skrollr-js/
 * https://rubygems.org/gems/skrollr-rails
 * https://gist.github.com/Prinzhorn/5796546
+* http://dev.opera.com/articles/view/creating-game-style-parallax-scrolling-zombie-edition/
