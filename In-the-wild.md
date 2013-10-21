@@ -32,3 +32,4 @@ All these website use skrollr.
 * http://jonnyacevedo.com/
 * http://www.chezlepicier.com/
 * http://www.mashauri.com
+* http://rjp.sfp-paris.fr
