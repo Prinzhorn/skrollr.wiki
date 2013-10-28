@@ -1,5 +1,7 @@
 All these website use skrollr.
 
+* http://www.academiadeideias.com/
+* http://www.circosesi.com.br/
 * http://www.fontwalk.de/
 * http://on-moon.ru/
 * http://coolnycprogram.com/2013/
