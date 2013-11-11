@@ -6,6 +6,16 @@ Debugging a (skrollr) website on mobile is a pain. Especially when you're new to
 
 ![screenshot from 2013-10-15 19 11 21](https://f.cloud.github.com/assets/679144/1335779/0e1e3520-35be-11e3-8b02-18d615d24ab7.png)
 
+## Only animate when scrolling down
+
+```js
+skrollr.init({
+    beforerender: function(data) {
+        return data.curTop > data.lastTop;
+    }
+});
+```
+
 ## Output the current scroll position
 
 Put a little scroll position indicator top right.
