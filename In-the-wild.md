@@ -1,5 +1,6 @@
 All these website use skrollr.
 
+* http://masskillings.usatoday.com
 * http://sc.edu
 * http://www.agenciamilagro.com.br/como-fazemos
 * http://www.academiadeideias.com/
