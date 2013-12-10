@@ -31,7 +31,6 @@ All these website use skrollr.
 * http://www.evanshalshaw.com/bondcars/
 * http://www.edel-und-stein.com/
 * http://erikreyna.com/ofthestreet/index.html
-* https://squareup.com/careers/creative
 * http://happy.is
 * http://www.futuremylove.com/
 * http://jonnyacevedo.com/
