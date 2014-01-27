@@ -1,4 +1,4 @@
 Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) only have limited time to do paid skrollr development, feel free to put a link to your website here if you offer paid skrollr development.
 
-* [Petr Tichy](http://ihatetomatoes.net) (ie: http://ihatetomatoes.net/merry-christmallax/)
+* [Petr Tichy](http://ihatetomatoes.net) (ie: [Merry Christmallax](http://ihatetomatoes.net/merry-christmallax/))
 * http://www.rconr.com (ie: http://www.nikkentechnologies.com/marquesa-jewelry.cfm)
