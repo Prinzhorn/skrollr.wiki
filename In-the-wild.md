@@ -3,6 +3,7 @@ All these website use skrollr.
 * http://ihatetomatoes.net/merry-christmallax/
 * http://masskillings.usatoday.com
 * http://sc.edu/homepage/2013_winter/
+* http://www.sc.edu/
 * http://www.agenciamilagro.com.br/como-fazemos
 * http://www.academiadeideias.com/
 * http://www.circosesi.com.br/
