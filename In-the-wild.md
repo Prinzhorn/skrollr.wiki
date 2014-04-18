@@ -11,7 +11,6 @@ All these website use skrollr.
 * http://www.fontwalk.de/
 * http://on-moon.ru/
 * http://coolnycprogram.com/2013/
-* http://kitkat.com/
 * http://www.kia.co.uk/new-cars/range/mid-sized-cars/proceed-gt/intro.aspx
 * http://moments.amag.ch/
 * http://michael2023.com/
