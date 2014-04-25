@@ -7,7 +7,7 @@ Try disabling the `forceHeight` option (set it to `false`).
 Mobile browsers seem to scroll the page when the input would be covered by the keyboard, and don't scroll back `onfocusout`. For those using jQuery, the easiest way to fix this is probably: 
 
 ```$('input').focusout(function() {
-        if (mobile) {
-            window.scrollTo(0, 0);
-        }
+if (mobile) {
+window.scrollTo(0, 0);
+}
 });```
