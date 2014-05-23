@@ -1,4 +1,4 @@
-All these website use skrollr.
+All these websites use skrollr.
 
 * http://www.albinotonnina.com
 * http://ihatetomatoes.net/merry-christmallax/
