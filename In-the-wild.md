@@ -49,3 +49,4 @@ All these websites use skrollr.
 * http://sosehrsindwirnurhier.de
 * http://www.pondrin.com/pondrin/index.html
 * http://20141123.lulu-and-me.com
+* http://canopycanopycanopy.com/contents/everyday_static_transmissions
