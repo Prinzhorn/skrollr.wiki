@@ -3,7 +3,7 @@
 ## The gap appears on load
 Try disabling the `forceHeight` option (set it to `false`).
 
-## The gap appears on mobile after inputs loose focus
+## The gap appears on mobile after inputs lose focus
 Mobile (iOS + Android) browsers seem to scroll the page when the input would be covered by the keyboard, and don't scroll back `onfocusout`. For those using jQuery, the easiest way to fix this is probably: 
 
 ```$('input').focusout(function() {
