@@ -51,3 +51,4 @@ All these websites use skrollr.
 * http://20141123.lulu-and-me.com
 * http://canopycanopycanopy.com/contents/everyday_static_transmissions
 * http://petercampanelli.com
+* http://ritwikd.com
