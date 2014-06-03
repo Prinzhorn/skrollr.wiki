@@ -1,5 +1,6 @@
 All these websites use skrollr.
 
+* http://sart0rial.com/
 * http://www.albinotonnina.com
 * http://ihatetomatoes.net/merry-christmallax/
 * http://masskillings.usatoday.com
