@@ -6,4 +6,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * Voltage (http://voltagead.com)
 * Impression (https://www.impression.co.uk)
 * [BBL Digital](http://www.bbldigital.com.au) - Sydney, Australia (developed [Send a Big Idea](http://sendabigidea.com/))
-* Bonsai Media Group (http://www.bonsaimediagroup.com) - Seattle Washington
+* [Bonsai Media Group](http://www.bonsaimediagroup.com) - Seattle Washington
