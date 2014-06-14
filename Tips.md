@@ -95,5 +95,5 @@ So you need to throttle your callback. If you happen to use a standard library e
 
 Here's a demo that embraces all of the above, written in comfy CoffeeScript:
 
-* Demo: http://jsbin.com/gozota/6
-* Source: http://jsbin.com/gozota/6/edit?html,css,js
+* Demo: http://jsbin.com/gozota/7
+* Source: http://jsbin.com/gozota/7/edit?html,css,js
