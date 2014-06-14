@@ -89,6 +89,8 @@ Note that Skrollr hijacks vanilla browser behavior of scrolling the page to the 
 1. Before initializing Skrollr, read the hash from browser's URL.
 2. Set a timer for 500-1000 ms that would reset the hash scroll the page to the beginning of the corresponding section. The simpliest way to do this is to use [the `click` method](https://github.com/Prinzhorn/skrollr-menu#programmatically-triggering-a-click) of the [skrollr-menu](https://github.com/Prinzhorn/skrollr-menu) plugin.
 
+The timer approach is kinda ugly. If you have a better idea, please leave a comment [here](https://github.com/Prinzhorn/skrollr/issues/269).
+
 Another issue you'll have to work around is the fact that Skrollr executes `render` callback hundreds of times per second during scrolling. You definitely don't want your callback to run that much: that's completely unnecessary and will slow down the browser.
 
 So you need to throttle your callback. If you happen to use a standard library extension plugin like [Lo-Dash](http://lodash.com/docs#throttle) in your project, use it's [throttle](http://lodash.com/docs#throttle) method. If you don't, you can use the tiny [jquery.timer-tools](https://github.com/lolmaus/jquery.timer-tools#throttle--mstimeout-context-callback-) plugin.
