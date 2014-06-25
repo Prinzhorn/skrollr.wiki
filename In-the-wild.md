@@ -50,9 +50,11 @@ All these websites use skrollr.
 * http://www.footlocker.eu/ruletheholidays
 * http://createthefuture.fit.edu
 * http://sosehrsindwirnurhier.de
+* http://www.akita.co.uk/computing-history/
 * http://www.pondrin.com/pondrin/index.html
 * http://20141123.lulu-and-me.com
 * http://canopycanopycanopy.com/contents/everyday_static_transmissions
 * http://petercampanelli.com
 * http://ritwikd.com
 * http://sendabigidea.com/
+* http://www.harveywatersofteners.co.uk/history-interior-design
