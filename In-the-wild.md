@@ -1,7 +1,7 @@
 All these websites use skrollr.
 
 * http://www.cs-trek.appspot.com
-* http://fifa-5s.appspot.com
+* http://fifa-5s.appspot.com       [its parallax effects may not work in chrome; so, try firefox or IE]
 * http://sart0rial.com/
 * http://www.albinotonnina.com
 * http://ihatetomatoes.net/merry-christmallax/
