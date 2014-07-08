@@ -1,0 +1,1 @@
+[Parallax Scrolling Master Class](http://ihatetomatoes.net/product/parallax-scrolling-master-class/) by Petr Tichy
