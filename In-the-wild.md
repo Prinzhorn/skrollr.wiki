@@ -1,5 +1,6 @@
 All these websites use skrollr.
 
+* http://www.sosbiglietti.it/
 * http://www.sublight.me/
 * http://www.cs-trek.appspot.com
 * http://fifa-5s.appspot.com       [its parallax effects may not work in chrome; so, try firefox or IE]
