@@ -60,6 +60,7 @@ All these websites use skrollr.
 * http://ritwikd.com
 * http://sendabigidea.com/
 * http://www.harveywatersofteners.co.uk/history-interior-design
+* http://www.kitkat.com/android/
 
 And these apps:
 
