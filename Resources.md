@@ -1,5 +1,7 @@
 Useful resources like tutorials or blog posts.
 
+* [Skrollr Cheatsheet](https://ihatetomatoes.net/skrollr-cheatsheet/)
+* https://ihatetomatoes.net/create-scrolling-slideshow-using-skrollr/
 * http://ihatetomatoes.net/simple-parallax-scrolling-tutorial/
 * http://ihatetomatoes.net/how-to-create-a-parallax-scrolling-website/
 * http://www.guardian.co.uk/info/developer-blog/2012/nov/20/how-we-built-america-elect-graphic-novel-interactive
