@@ -1,0 +1,69 @@
+All these websites use skrollr.
+
+* http://pacificpolitics.com/slideshows/timor/
+* http://reallygoodjuices.nl/
+* http://www.sosbiglietti.it/
+* http://www.sublight.me/
+* http://www.cs-trek.appspot.com
+* http://fifa-5s.appspot.com       [its parallax effects may not work in chrome; so, try firefox or IE]
+* http://sart0rial.com/
+* http://www.albinotonnina.com
+* http://ihatetomatoes.net/merry-christmallax/
+* http://masskillings.usatoday.com
+* http://sc.edu/homepage/2013_winter/
+* http://www.sc.edu/
+* http://www.agenciamilagro.com.br/como-fazemos
+* http://www.academiadeideias.com/
+* http://www.circosesi.com.br/
+* http://www.fontwalk.de/
+* http://on-moon.ru/
+* http://coolnycprogram.com/2013/
+* http://www.kia.co.uk/new-cars/range/mid-sized-cars/proceed-gt/intro.aspx
+* http://moments.amag.ch/
+* http://michael2023.com/
+* http://11septiembre1973.latercera.com/
+* http://lordandtaylorfirstlook.com/
+* http://www.cabletv.com/the-walking-dead
+* http://hypervenom.nike.com/
+* http://shop.bigcartel.com
+* http://www.photo-mark.com/funhouse/chess/
+* http://www.entropy-thegame.com/
+* http://nclud.com/welcome/
+* http://moto.oakley.com/
+* http://pixeljuice.ru/en
+* http://everylastdrop.co.uk/
+* http://erfgenaam.submarinechannel.com/en/
+* http://www.guardian.co.uk/world/interactive/2012/dec/21/2012-america-year-review
+* http://www.guardian.co.uk/world/interactive/2012/nov/06/america-elect-graphic-novel
+* http://www.officeline.se/kampanj/
+* http://www.direct.tv/thekingsroadmap/
+* http://www.evanshalshaw.com/bondcars/
+* http://www.edel-und-stein.com/
+* http://erikreyna.com/ofthestreet/index.html
+* http://happy.is
+* http://www.futuremylove.com/
+* http://jonnyacevedo.com/
+* http://www.chezlepicier.com/
+* http://www.mashauri.com
+* http://rjp.sfp-paris.fr
+* http://www.nikkentechnologies.com/mstrides-insoles.cfm
+* http://www.nikkentechnologies.com/marquesa-jewelry.cfm
+* http://www.nikkentechnologies.com/kenkotherm-headband.cfm
+* http://www.kalasaurabh.com/
+* http://www.since97.com
+* http://www.footlocker.eu/ruletheholidays
+* http://createthefuture.fit.edu
+* http://sosehrsindwirnurhier.de
+* http://www.akita.co.uk/computing-history/
+* http://www.pondrin.com/pondrin/index.html
+* http://20141123.lulu-and-me.com
+* http://canopycanopycanopy.com/contents/everyday_static_transmissions
+* http://petercampanelli.com
+* http://ritwikd.com
+* http://sendabigidea.com/
+* http://www.harveywatersofteners.co.uk/history-interior-design
+* http://www.kitkat.com/android/
+
+And these apps:
+
+* https://itunes.apple.com/gb/app/robins-challenge/id856831181?mt=8
