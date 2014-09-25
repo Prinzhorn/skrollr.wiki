@@ -64,6 +64,7 @@ All these websites use skrollr.
 * http://www.harveywatersofteners.co.uk/history-interior-design
 * http://www.kitkat.com/android/
 * http://sites.garmin.com/virb/
+* http://brodiebikes.com/2014/
 
 And these apps:
 
