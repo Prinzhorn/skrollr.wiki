@@ -8,4 +8,5 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [BBL Digital](http://www.bbldigital.com.au) - Sydney, Australia (developed [Send a Big Idea](http://sendabigidea.com/))
 * [Bonsai Media Group](http://www.bonsaimediagroup.com) - Seattle Washington
 * [sepasso - Software Engineering](http://www.sepasso.de/) - Mainz, Germany
+* [shubham bhartiya](https://www.facebook.com/shubham.bhartiya) - Mumbai, India
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
