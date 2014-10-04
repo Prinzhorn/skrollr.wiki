@@ -67,6 +67,7 @@ All these websites use skrollr.
 * http://www.kitkat.com/android/
 * http://sites.garmin.com/virb/
 * http://brodiebikes.com/2014/
+* http://www.akita.co.uk/movement-of-data/ [Loads of animated SVGs]
 
 And these apps:
 
