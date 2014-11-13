@@ -1,5 +1,6 @@
 All these websites use skrollr.
 
+* http://www.scrollyourweather.com [only for Chrome, 1080p]
 * http://www.fieldnation.com
 * https://moodi.org/
 * http://pacificpolitics.com/slideshows/timor/
