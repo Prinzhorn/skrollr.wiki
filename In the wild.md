@@ -72,6 +72,7 @@ All these websites use skrollr.
 * http://eckwerk.com
 * http://www.goldenhourstudios.com/meet-jesse/
 * http://mensageirosambientais.com/
+* http://groupelephant.com/
 
 And these apps:
 
