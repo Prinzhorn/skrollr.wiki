@@ -74,6 +74,7 @@ All these websites use skrollr.
 * http://www.goldenhourstudios.com/meet-jesse/
 * http://mensageirosambientais.com/
 * http://groupelephant.com/
+* http://billyblob.com/scrollables/inner-assterix/
 
 And these apps:
 
