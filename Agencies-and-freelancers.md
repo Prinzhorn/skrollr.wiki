@@ -11,3 +11,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [sepasso - Software Engineering](http://www.sepasso.de/) - Mainz, Germany
 * [shubham bhartiya](https://www.facebook.com/shubham.bhartiya) - Mumbai, India
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
+* [poweredbycoffee](http://poweredbycoffee.co.uk) - Glasgow, Newcastle & London. UK.
