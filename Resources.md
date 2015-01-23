@@ -1,5 +1,5 @@
 Useful resources like tutorials or blog posts.
-
+* [Skrollrmation](https://github.com/danfickle/skrollrmation) Skrollrmation is an open source visual design tool for animating images using the skrollr.js library.
 * [Skrollr Cheatsheet](https://ihatetomatoes.net/skrollr-cheatsheet/) by Petr Tichy
 * [How To Create A Scrolling Slideshow using Skrollr](https://ihatetomatoes.net/create-scrolling-slideshow-using-skrollr/) by Petr Tichy
 * [Simple parallax scrolling tutorial](https://ihatetomatoes.net/simple-parallax-scrolling-tutorial/) by Petr Tichy
