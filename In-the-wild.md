@@ -77,6 +77,7 @@ All these websites use skrollr.
 * http://groupelephant.com/
 * http://billyblob.com/scrollables/inner-assterix/
 * http://www.RachelDCartwright.com
+* http://www.nominate.noaa.gov/
 
 And these apps:
 
