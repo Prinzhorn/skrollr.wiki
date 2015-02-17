@@ -12,3 +12,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [shubham bhartiya](https://www.facebook.com/shubham.bhartiya) - Mumbai, India
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
 * [poweredbycoffee](http://poweredbycoffee.co.uk) - Glasgow, Newcastle & London. UK.
+* [Anthmatic](http://anthmatic.com) - New Hampshire, USA
