@@ -14,6 +14,7 @@ All these websites use skrollr.
 * http://www.albinotonnina.com
 * http://ihatetomatoes.net/merry-christmallax/
 * http://masskillings.usatoday.com
+* http://sc.edu/
 * http://sc.edu/homepage/2014_service/
 * http://sc.edu/homepage/2013_winter/
 * http://www.agenciamilagro.com.br/como-fazemos
