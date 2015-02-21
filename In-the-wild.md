@@ -19,10 +19,8 @@ All these websites use skrollr.
 * http://www.academiadeideias.com/
 * http://www.circosesi.com.br/
 * http://www.fontwalk.de/
-* http://on-moon.ru/
 * http://coolnycprogram.com/2013/
 * http://www.kia.co.uk/new-cars/range/mid-sized-cars/proceed-gt/intro.aspx
-* http://moments.amag.ch/
 * http://michael2023.com/
 * http://11septiembre1973.latercera.com/
 * http://lordandtaylorfirstlook.com/
