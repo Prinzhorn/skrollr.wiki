@@ -13,3 +13,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
 * [poweredbycoffee](http://poweredbycoffee.co.uk) - Glasgow, Newcastle & London. UK.
 * [Anthmatic](http://anthmatic.com) - New Hampshire, USA
+* [Niceau Online Development](http://www.niceau.nl) - Amsterdam, Netherlands
