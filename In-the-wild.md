@@ -1,4 +1,5 @@
 All these websites use skrollr.
+* Medical Manpower (http://www.medicalmanpowersolutions.com/)
 * https://www.vintagereport.com/
 * http://ivanfonin.com/
 * http://www.scrollyourweather.com [only for Chrome, 1080p]
