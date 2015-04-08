@@ -1,4 +1,5 @@
 All these websites use skrollr.
+* http://jigyasa.in
 * Medical Manpower (http://www.medicalmanpowersolutions.com/)
 * https://www.vintagereport.com/
 * http://ivanfonin.com/
