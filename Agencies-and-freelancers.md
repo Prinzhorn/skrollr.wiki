@@ -17,3 +17,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [I'm Not Marvin](http://imnotmarvin.com) - Oregon, USA
 * [AdamHusar.com - Contract Front-end Developer](http://adamhusar.com) - Europe
 * [imos GmbH](http://www.imos.net) - Göppingen, Germany
+* [A Sling and a Stone](http://www.aslingandastone.com) - Ogema, Wisconsin, USA
