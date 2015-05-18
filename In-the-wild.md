@@ -81,6 +81,7 @@ All these websites use skrollr.
 * http://www.biacosta.com/
 * https://vwo.com/what-is-ab-testing/
 * http://nsp.ninkasibrewing.com
+* http://www.momentmal.info
 
 And these apps:
 
