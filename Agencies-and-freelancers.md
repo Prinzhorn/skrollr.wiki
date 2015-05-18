@@ -18,3 +18,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [AdamHusar.com - Contract Front-end Developer](http://adamhusar.com) - Europe
 * [imos GmbH](http://www.imos.net) - Göppingen, Germany
 * [A Sling and a Stone](http://www.aslingandastone.com) - Ogema, Wisconsin, USA
+* [Polyxo](http://www.polyxo.de) - Halle (Saale), Germany
