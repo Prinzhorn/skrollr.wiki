@@ -82,6 +82,7 @@ All these websites use skrollr.
 * https://vwo.com/what-is-ab-testing/
 * http://nsp.ninkasibrewing.com
 * http://www.momentmal.info
+* http://www.mitsumura-tosho.co.jp/history/index.html
 
 And these apps:
 
