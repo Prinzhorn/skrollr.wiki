@@ -84,6 +84,7 @@ All these websites use skrollr.
 * http://www.momentmal.info
 * http://www.mitsumura-tosho.co.jp/history/index.html
 * https://system76.com
+* https://wordpress.org/themes/cover/
 
 And these apps:
 
