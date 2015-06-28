@@ -1,4 +1,5 @@
 All these websites use skrollr.
+* http://activitycloud.com [Home page and feature pages]
 * http://jigyasa.in
 * Medical Manpower (http://www.medicalmanpowersolutions.com/)
 * https://www.vintagereport.com/
