@@ -1,4 +1,5 @@
 All these websites use skrollr.
+* http://www.urthlabs.com/ [Interactive Graphic Novels for News]
 * http://activitycloud.com [Home page and feature pages]
 * http://jigyasa.in
 * Medical Manpower (http://www.medicalmanpowersolutions.com/)
