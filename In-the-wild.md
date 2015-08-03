@@ -36,6 +36,8 @@ All these websites use skrollr.
 * http://nclud.com/welcome/
 * http://moto.oakley.com/
 * http://pixeljuice.ru/en
+* http://mclawges22.github.io/SesameStreet/
+* http://poweringanation.org/water-dev/intro/PAN/index.html
 * http://everylastdrop.co.uk/
 * http://erfgenaam.submarinechannel.com/en/
 * http://www.guardian.co.uk/world/interactive/2012/dec/21/2012-america-year-review
