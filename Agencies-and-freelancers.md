@@ -11,6 +11,7 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [sepasso - Software Engineering](http://www.sepasso.de/) - Mainz, Germany
 * [shubham bhartiya](https://www.facebook.com/shubham.bhartiya) - Mumbai, India
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
+* Paul La Valle [http://www.paullavalle.com/] - Connecticut, USA
 * [poweredbycoffee](http://poweredbycoffee.co.uk) - Glasgow, Newcastle & London. UK.
 * [Anthmatic](http://anthmatic.com) - New Hampshire, USA
 * [Niceau Online Development](http://www.niceau.nl) - Amsterdam, Netherlands
