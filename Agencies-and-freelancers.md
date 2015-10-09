@@ -21,3 +21,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [A Sling and a Stone](http://www.aslingandastone.com) - Ogema, Wisconsin, USA
 * [Polyxo](http://www.polyxo.de) - Halle (Saale), Germany
 * [EEGL Interactive](http://www.eegl.co) – NYC & Budapest
+* [Andrei Glingeanu](http://andreiglingeanu.github.io/about/) - Rep. of Moldova
