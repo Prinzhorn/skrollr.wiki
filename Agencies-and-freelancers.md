@@ -22,3 +22,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [Polyxo](http://www.polyxo.de) - Halle (Saale), Germany
 * [EEGL Interactive](http://www.eegl.co) – NYC & Budapest
 * [Andrei Glingeanu](http://andreiglingeanu.github.io/about/) - Rep. of Moldova
+* [Sachin Khosla](http://digimantra.com/) - Sachin Khosla - India
