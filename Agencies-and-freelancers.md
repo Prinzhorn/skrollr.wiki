@@ -1,5 +1,6 @@
 Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) only have limited time to do paid skrollr development, feel free to put a link to your website here if you offer paid skrollr development.
 
+* Paul La Valle [http://www.paullavalle.com/] - Connecticut, USA
 * Ivan Fonin (http://ivanfonin.com/)
 * [Petr Tichy](http://ihatetomatoes.net) (ie: [Merry Christmallax](http://ihatetomatoes.net/merry-christmallax/))
 * http://www.rconr.com (ie: http://www.nikkentechnologies.com/marquesa-jewelry.cfm)
@@ -11,7 +12,6 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [sepasso - Software Engineering](http://www.sepasso.de/) - Mainz, Germany
 * [shubham bhartiya](https://www.facebook.com/shubham.bhartiya) - Mumbai, India
 * [Digital Dealers](http://digitaldealers.mx) - Mexico City, Mexico
-* Paul La Valle [http://www.paullavalle.com/] - Connecticut, USA
 * [poweredbycoffee](http://poweredbycoffee.co.uk) - Glasgow, Newcastle & London. UK.
 * [Anthmatic](http://anthmatic.com) - New Hampshire, USA
 * [Niceau Online Development](http://www.niceau.nl) - Amsterdam, Netherlands
