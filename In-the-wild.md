@@ -92,6 +92,7 @@ All these websites use skrollr.
 * https://wordpress.org/themes/cover/
 * http://top.tsite.jp/special/tcp2015
 * http://zwoelfgrad.com
+* http://www.fazedesigns.com
 
 And these apps:
 
