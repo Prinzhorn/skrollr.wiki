@@ -25,3 +25,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [Sachin Khosla](http://digimantra.com/) - Sachin Khosla - India
 * [Rob Davarnia](http://www.robdvr.com/) - California, USA
 * [Wetelo, Inc.](https://wetelo.com/) - Delaware, USA
+* [FazeDesigns](http://www.fazedesigns.com) - Sydney, Australia
