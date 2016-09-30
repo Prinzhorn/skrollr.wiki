@@ -93,6 +93,7 @@ All these websites use skrollr.
 * http://top.tsite.jp/special/tcp2015
 * http://zwoelfgrad.com
 * http://www.fazedesigns.com
+* http://www.justdesign.co.za/
 
 And these apps:
 
