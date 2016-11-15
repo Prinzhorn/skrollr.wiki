@@ -1,5 +1,5 @@
 All these websites use skrollr.
-* http://sparkhouselabs.com [Sparkhouse Labs]
+
 * http://www.urthlabs.com/ [Interactive Graphic Novels for News]
 * http://activitycloud.com [Home page and feature pages]
 * http://jigyasa.in
