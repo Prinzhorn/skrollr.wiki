@@ -27,3 +27,4 @@ Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) on
 * [Wetelo, Inc.](https://wetelo.com/) - Delaware, USA
 * [FazeDesigns](http://www.fazedesigns.com) - Sydney, Australia
 * [LimeStudios](http://www.lime-studios.com) - Atlanta, GA
+* [Artlytical Media](http://artlyticalmedia.com) – Novi Sad, Serbia & Martha's Vineyard, USA
