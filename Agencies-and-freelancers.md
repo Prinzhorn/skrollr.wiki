@@ -1,6 +1,6 @@
 Since I ([@Prinzhorn](https://twitter.com/Prinzhorn), the creator of skrollr) only have limited time to do paid skrollr development, feel free to put a link to your website here if you offer paid skrollr development.
 
-* CHIMO Internet Agency [http://chimo.me/] - Krasnodar, Russia
+* CHIMO Internet Agency (http://chimo.me/) - Krasnodar, Russia
 * Paul La Valle [http://www.paullavalle.com/] - Connecticut, USA
 * Ivan Fonin (http://ivanfonin.com/)
 * [Petr Tichy](http://ihatetomatoes.net) (ie: [Merry Christmallax](http://ihatetomatoes.net/merry-christmallax/))
